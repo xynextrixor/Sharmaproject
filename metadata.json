@@ -1,0 +1,6 @@
+{
+  "name": "Sharma Digital",
+  "description": "A modern, premium landing page for a Common Service Center offering Aadhaar, PAN card, and digital services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
