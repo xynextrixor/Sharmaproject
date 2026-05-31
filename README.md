@@ -36,12 +36,12 @@ Sharma Digital is a premium landing page built for a Common Service Center offer
 
 ## 🧰 Tech Stack
 
-| Layer | Tools |
-|---|---|
-| Frontend | React 19, TypeScript |
-| Build Tool | Vite |
-| Styling | Tailwind CSS |
-| Routing | React Router DOM |
+| Layer      | Tools                |
+| ---------- | -------------------- |
+| Frontend   | React 19, TypeScript |
+| Build Tool | Vite                 |
+| Styling    | Tailwind CSS         |
+| Routing    | React Router DOM     |
 | Icons / UI | Lucide React, Motion |
 
 ---
@@ -87,13 +87,13 @@ The app will run on the Vite dev server.
 
 ## 🛠️ Available Scripts
 
-| Command | Description |
-|---|---|
-| `npm run dev` | Start the development server |
-| `npm run build` | Create a production build |
+| Command           | Description                  |
+| ----------------- | ---------------------------- |
+| `npm run dev`     | Start the development server |
+| `npm run build`   | Create a production build    |
 | `npm run preview` | Preview the production build |
-| `npm run lint` | Run TypeScript type checking |
-| `npm run clean` | Remove generated build files |
+| `npm run lint`    | Run TypeScript type checking |
+| `npm run clean`   | Remove generated build files |
 
 ---
 
